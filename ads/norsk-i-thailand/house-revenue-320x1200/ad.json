@@ -1,0 +1,17 @@
+{
+    "id":  "house-revenue-320x1200",
+    "partnerId":  "norsk-i-thailand",
+    "name":  "House ad 320x1200",
+    "format":  "banner",
+    "destination":  "/annonser/",
+    "active":  true,
+    "asset":  "house-revenue-320x1200.jpg",
+    "alt":  "Nå nordmenn i Thailand med en høy annonseplass",
+    "mediaType":  "image/jpeg",
+    "bytes":  76412,
+    "intrinsicWidth":  320,
+    "intrinsicHeight":  1200,
+    "displayWidth":  320,
+    "displayHeight":  1200,
+    "density":  1
+}

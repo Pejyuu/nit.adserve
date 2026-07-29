@@ -1,1 +1,24 @@
-{"id":"article-header","name":"Article header banner","active":true,"formats":["banner"],"desktop":{"breakpoint":768,"dimensions":["728x90"],"scale":true},"mobile":{"breakpoint":767,"dimensions":[],"scale":true},"houseAdId":"","collapseWhenEmpty":true}
+{
+    "id":  "article-header",
+    "name":  "Article header banner",
+    "active":  true,
+    "formats":  [
+                    "banner"
+                ],
+    "desktop":  {
+                    "breakpoint":  768,
+                    "dimensions":  [
+                                       "728x90"
+                                   ],
+                    "scale":  true
+                },
+    "mobile":  {
+                   "breakpoint":  767,
+                   "dimensions":  [
+
+                                  ],
+                   "scale":  true
+               },
+    "houseAdId":  "house-revenue-728x90",
+    "collapseWhenEmpty":  true
+}

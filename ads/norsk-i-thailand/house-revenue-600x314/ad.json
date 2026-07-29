@@ -1,0 +1,17 @@
+{
+    "id":  "house-revenue-600x314",
+    "partnerId":  "norsk-i-thailand",
+    "name":  "House ad 600x314",
+    "format":  "banner",
+    "destination":  "/annonser/",
+    "active":  true,
+    "asset":  "house-revenue-600x314.jpg",
+    "alt":  "Annonser hos Norsk i Thailand ved Chao Phraya-elven",
+    "mediaType":  "image/jpeg",
+    "bytes":  47497,
+    "intrinsicWidth":  600,
+    "intrinsicHeight":  314,
+    "displayWidth":  600,
+    "displayHeight":  314,
+    "density":  1
+}

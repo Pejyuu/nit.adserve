@@ -1,0 +1,17 @@
+{
+    "id":  "house-revenue-728x90",
+    "partnerId":  "norsk-i-thailand",
+    "name":  "House ad 728x90",
+    "format":  "banner",
+    "destination":  "/annonser/",
+    "active":  true,
+    "asset":  "house-revenue-728x90.jpg",
+    "alt":  "Norsk i Thailand annonseplass ved solnedgang over Bangkok",
+    "mediaType":  "image/jpeg",
+    "bytes":  12696,
+    "intrinsicWidth":  728,
+    "intrinsicHeight":  90,
+    "displayWidth":  728,
+    "displayHeight":  90,
+    "density":  1
+}

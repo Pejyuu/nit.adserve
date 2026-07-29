@@ -1,0 +1,1 @@
+{"id":"dedicated-tall","name":"Dedicated tall promotion","active":true,"formats":["banner"],"desktop":{"breakpoint":1024,"dimensions":["300x600","320x1200"],"scale":true},"mobile":{"breakpoint":1023,"dimensions":[],"scale":false},"houseAdId":"","collapseWhenEmpty":true}

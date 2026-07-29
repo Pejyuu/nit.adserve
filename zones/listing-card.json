@@ -1,0 +1,1 @@
+{"id":"listing-card","name":"Listing promotional card","active":true,"formats":["banner","card"],"desktop":{"breakpoint":768,"dimensions":["600x314","300x225"],"scale":true},"mobile":{"breakpoint":767,"dimensions":["300x225"],"scale":true},"houseAdId":"","collapseWhenEmpty":true}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "partners": [
+    {
+      "id": "wise",
+      "name": "Wise",
+      "type": "affiliate",
+      "tags": [
+        "finance",
+        "banking"
+      ],
+      "disclosure": "affiliate",
+      "destination": "https://go.norskithailand.info/wise",
+      "active": true
+    }
+  ],
+  "ads": [],
+  "campaigns": [],
+  "placements": []
+}
